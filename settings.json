@@ -1,0 +1,15 @@
+{
+  "bank_name": "Opay",
+  "bank_account": "8066278547",
+  "account_holder": "Asipa Iyabo Bunmi",
+  "prices": {
+    "Vehicle Documents Processing": 25000,
+    "Fancy Plate Number": 150000,
+    "Dealer Number": 85000,
+    "Driver Licence": 15000,
+    "International Driver’s Licence": 45000,
+    "Plate Number Replacement": 18000,
+    "Tinted Permit (Tinted Glass Permit)": 35000,
+    "ECMR (Electronic Central Motor Registry)": 12000
+  }
+}
